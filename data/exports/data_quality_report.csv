@@ -1,0 +1,12 @@
+metric,value
+initial_rows,50
+rows_after_dropna,50
+rows_after_sales_filter,50
+rows_after_duplicate_removal,50
+missing_values,0
+invalid_dates,0
+negative_sales,0
+impossible_temperatures,0
+invalid_fuel_prices,0
+invalid_cpi,0
+invalid_unemployment,0
